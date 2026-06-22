@@ -1,0 +1,60 @@
+Example Input:
+Library Management System
+
+Example Output:
+
+Actors:
+
+* Admin
+* Student
+
+Functional Requirements:
+
+1. Add books.
+2. Search books.
+3. Borrow books.
+4. Return books.
+5. Manage users.
+
+Non-Functional Requirements:
+
+1. Fast response time.
+2. Secure login.
+3. Reliable database storage.
+
+User Stories:
+
+1. As a student, I want to search books so that I can find required material.
+2. As an admin, I want to add books so that the library inventory remains updated.
+
+---
+
+Example Input:
+Hospital Management System
+
+Example Output:
+
+Actors:
+
+* Doctor
+* Patient
+* Receptionist
+* Admin
+
+Functional Requirements:
+
+1. Register patients.
+2. Schedule appointments.
+3. Manage medical records.
+4. Generate reports.
+
+Non-Functional Requirements:
+
+1. Data confidentiality.
+2. High availability.
+3. Easy-to-use interface.
+
+User Stories:
+
+1. As a doctor, I want to access patient records so that I can provide proper treatment.
+2. As a receptionist, I want to schedule appointments so that patients can be managed efficiently.

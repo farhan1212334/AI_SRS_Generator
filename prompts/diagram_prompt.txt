@@ -1,0 +1,18 @@
+Generate PlantUML code for the given software system.
+
+Generate:
+
+1. Use Case Diagram
+2. Class Diagram
+3. Activity Diagram
+4. Sequence Diagram
+5. Entity Relationship Diagram
+
+Requirements:
+
+* Use valid PlantUML syntax.
+* Include all actors and major system functionalities.
+* Use meaningful class and entity names.
+* Ensure the generated diagrams are logically consistent.
+* Return only PlantUML code.
+* Do not include explanations outside the code.

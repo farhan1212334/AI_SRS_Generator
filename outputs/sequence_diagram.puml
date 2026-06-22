@@ -1,0 +1,10 @@
+
+@startuml
+actor Customer
+
+Customer -> System : Login
+System --> Customer : Success
+
+Customer -> System : Place Order
+System --> Customer : Confirmation
+@enduml

@@ -1,0 +1,19 @@
+Unified Modeling Language (UML)
+
+Common diagrams:
+
+1. Use Case Diagram
+2. Class Diagram
+3. Activity Diagram
+4. Sequence Diagram
+5. Entity Relationship Diagram
+
+Actors represent users interacting with the system.
+
+Use cases represent system functionalities.
+
+Class diagrams describe classes and relationships.
+
+Sequence diagrams represent interactions over time.
+
+Activity diagrams describe workflows.

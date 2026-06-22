@@ -1,0 +1,18 @@
+Software Requirement Specification (SRS)
+
+Sections:
+
+1. Introduction
+2. Overall Description
+3. Functional Requirements
+4. Non-Functional Requirements
+5. Assumptions
+6. Constraints
+7. Use Cases
+8. External Interfaces
+9. Data Requirements
+10. Appendices
+
+Functional requirements describe what the system must do.
+
+Non-functional requirements describe quality attributes such as performance, reliability, usability, maintainability, and security.

@@ -1,0 +1,8 @@
+
+@startuml
+start
+:Login;
+:Browse Menu;
+:Place Order;
+stop
+@enduml

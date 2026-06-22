@@ -1,0 +1,9 @@
+
+@startuml
+entity Customer
+entity Order
+entity Payment
+
+Customer ||--o{ Order
+Order ||--|| Payment
+@enduml

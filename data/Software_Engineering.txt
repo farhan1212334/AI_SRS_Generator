@@ -1,0 +1,25 @@
+Software Engineering Principles
+
+Requirements should be:
+
+- Correct
+- Complete
+- Consistent
+- Verifiable
+- Traceable
+- Modifiable
+
+Software development phases:
+
+1. Requirements Analysis
+2. Design
+3. Implementation
+4. Testing
+5. Deployment
+6. Maintenance
+
+User stories follow the format:
+
+As a <user>,
+I want <goal>,
+so that <benefit>.

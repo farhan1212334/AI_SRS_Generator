@@ -1,0 +1,9 @@
+
+@startuml
+class Customer
+class Order
+class Payment
+
+Customer "1" -- "*" Order
+Order --> Payment
+@enduml
